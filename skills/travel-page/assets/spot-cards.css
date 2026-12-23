@@ -1,0 +1,101 @@
+/* Component-only styles; the surrounding page owns its layout and theme. */
+.travel-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.travel-cards__item {
+  min-width: 0;
+}
+
+.travel-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+  border: 1px solid var(--travel-card-border, rgba(27, 54, 93, .2));
+  border-radius: .75rem;
+  background: var(--paper, #F5F4ED);
+  color: var(--text, #2A2A26);
+  text-decoration: none;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: rgba(27, 54, 93, .16);
+  transition: box-shadow .16s ease, border-color .16s ease;
+}
+
+.travel-card:focus-visible {
+  outline: 3px solid var(--ink, #1B365D);
+  outline-offset: 4px;
+}
+
+.travel-card__photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.travel-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: .75rem;
+  padding: 1rem;
+}
+
+.travel-card__title {
+  display: flex;
+  align-items: baseline;
+  gap: .625rem;
+  margin: 0;
+  color: var(--ink, #1B365D);
+  font-size: 1.125rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.travel-card__number {
+  flex: 0 0 auto;
+  font-variant-numeric: tabular-nums;
+}
+
+.travel-card__description {
+  margin: 0;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+
+.travel-card__action {
+  display: block;
+  margin-top: auto;
+  color: var(--ink, #1B365D);
+  font-size: .875rem;
+  line-height: 1.5;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.travel-card__new-window {
+  display: inline-block;
+  font-size: .8rem;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .travel-card:hover {
+    border-color: var(--ink, #1B365D);
+    box-shadow: 0 4px 16px rgba(27, 54, 93, .12);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .travel-card {
+    transition: none;
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "name": "趵突泉",
+    "lng": 117.015893,
+    "lat": 36.661087,
+    "coordinateSystem": "gcj02"
+  },
+  {
+    "name": "黑虎泉",
+    "lng": 117.033525,
+    "lat": 36.662414,
+    "coordinateSystem": "gcj02"
+  },
+  {
+    "name": "山东博物馆",
+    "lng": 117.095731,
+    "lat": 36.658157,
+    "coordinateSystem": "gcj02"
+  }
+]
