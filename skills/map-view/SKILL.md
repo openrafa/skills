@@ -1,7 +1,7 @@
 ---
 name: map-view
 description: 将已核实点位与已准备的日图装配成可交互地图组件，支持高德多点、Leaflet、按日静态三个视图。用于地图组件、地点编号和高德链接；不查地点、不规划、不生成 PNG、不拼整页或发布资源。
-license: MIT
+license: LicenseRef-MITNC-1.0
 metadata:
   author: openrafa
   version: "1.0.0"

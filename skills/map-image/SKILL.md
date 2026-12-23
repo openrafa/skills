@@ -1,7 +1,7 @@
 ---
 name: map-image
 description: 从已核实的 GCJ-02 点位生成本地高德静态地图 PNG 和资源清单。用于静态地图、打印图、明确的按日地图或分区图；不写攻略、不拼网页、不上传图片或发布页面。交互组件交给 map-view。
-license: MIT
+license: LicenseRef-MITNC-1.0
 metadata:
   author: openrafa
   version: "1.0.0"

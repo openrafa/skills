@@ -2,7 +2,7 @@
 
 [English](README.md) · [中文](README.zh-CN.md)
 
-Standalone, engineering-grade [Agent Skills](https://skills.sh/) packaged for the `npx skills add` CLI and any compatible runtime (OMP, Codex, Claude Code, Cursor, OpenCode, and more).
+Standalone, engineering-grade [Agent Skills](https://skills.sh/) packaged for the `npx skills add` CLI and compatible runtimes (OMP, Codex, Cursor, OpenCode, and more).
 
 No root `SKILL.md` is shipped; every skill lives cleanly under `skills/<name>/SKILL.md` with exact frontmatter `name` matching for reliable discovery.
 
@@ -70,7 +70,7 @@ bash scripts/validate.sh
 
 ## License & third-party notices
 
-- Repository original code & skills: MIT License — Copyright (c) 2026 [Cyame](https://github.com/Cyame). See [`LICENSE`](LICENSE).
+- Repository original code & skills: MIT + NO CLAUDE License ([MITNC-1.0](LICENSE), `LicenseRef-MITNC-1.0`) — Copyright (c) 2026 [Cyame](https://github.com/Cyame).
 - Bundled third-party assets inside `skills/map-view/assets/`:
   - [Leaflet 1.9.4](https://leafletjs.com/) — BSD 2-Clause ([`leaflet.LICENSE`](skills/map-view/assets/leaflet.LICENSE))
   - [coordtransform 2.1.2](https://github.com/wandergis/coordtransform) — MIT ([`coordtransform.LICENSE`](skills/map-view/assets/coordtransform.LICENSE))

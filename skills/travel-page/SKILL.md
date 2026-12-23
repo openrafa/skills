@@ -1,7 +1,7 @@
 ---
 name: travel-page
 description: 将已有旅行攻略或已核实内容组装成本地可预览 HTML。用于旅游网页、行程展示页和地点图卡；负责页面与卡片，组合 map-view，按需消费静态 PNG。不规划路线、不保存主稿或固定版本、不调用部署。
-license: MIT
+license: LicenseRef-MITNC-1.0
 metadata:
   author: openrafa
   version: "1.0.0"

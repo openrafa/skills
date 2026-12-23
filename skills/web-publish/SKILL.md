@@ -1,7 +1,7 @@
 ---
 name: web-publish
 description: 发布已准备的 HTML、静态目录或图片资源并保存实际 URL 与回执；默认优先 Cloudflare Pages，未配置或明确失败时使用匿名 EdgeOne。用于发布、部署、托管或分享链接，不负责写攻略、布局或生成图片。
-license: MIT
+license: LicenseRef-MITNC-1.0
 metadata:
   author: openrafa
   version: "1.0.0"

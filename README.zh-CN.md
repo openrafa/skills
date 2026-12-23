@@ -2,7 +2,7 @@
 
 [English](README.md) · [中文](README.zh-CN.md)
 
-面向工程实践的独立 [Agent Skills](https://skills.sh/) 套件，遵循 `npx skills add` 发现标准，可直接用于 OMP、Codex、Claude Code、Cursor、OpenCode 等任意兼容运行时。
+面向工程实践的独立 [Agent Skills](https://skills.sh/) 套件，遵循 `npx skills add` 发现标准，可直接用于 OMP、Codex、Cursor、OpenCode 等兼容运行时。
 
 仓库根目录不放 `SKILL.md`；每个技能统一平铺在 `skills/<name>/SKILL.md`，且目录名与 YAML frontmatter `name` 严格一致。
 
@@ -68,7 +68,7 @@ bash scripts/validate.sh
 
 ## 许可与第三方声明
 
-- 仓库原创代码与技能：MIT License — Copyright (c) 2026 [Cyame](https://github.com/Cyame)，详见 [`LICENSE`](LICENSE)。
+- 仓库原创代码与技能：MIT + NO CLAUDE License（[MITNC-1.0](LICENSE)，`LicenseRef-MITNC-1.0`）— Copyright (c) 2026 [Cyame](https://github.com/Cyame)。
 - `skills/map-view/assets/` 内联的第三方资源：
   - [Leaflet 1.9.4](https://leafletjs.com/) — BSD 2-Clause（[`leaflet.LICENSE`](skills/map-view/assets/leaflet.LICENSE)）
   - [coordtransform 2.1.2](https://github.com/wandergis/coordtransform) — MIT（[`coordtransform.LICENSE`](skills/map-view/assets/coordtransform.LICENSE)）
